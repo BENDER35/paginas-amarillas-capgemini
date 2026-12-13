@@ -1,6 +1,6 @@
 # Capgemini Company Yellow Pages
 
-Local search tool for **contact details and reference persons** of **Capgemini in Spain**: head office, **19 offices** published on the official website (including Sogeti), 6 central services —contact, press, careers, investors, ethics and brands—, the Spanish leadership and **24 public professional profiles** (18 from the 50th anniversary page, 4 from leadership and 2 from communications) = **51 contacts**.
+Local search tool for **contact details and reference persons** of **Capgemini in Spain**: **2 head offices** (Madrid and Paris), **19 offices** published on the official website (including Sogeti), 6 central services —contact, careers, investors, ethics and the Capgemini Engineering and Invent brands—, the Spanish leadership and **24 public professional profiles** (18 from the 50th anniversary page, 4 from leadership and 2 from communications) = **51 contacts**.
 
 - 🇪🇸 Spanish: `README.md` · 🇬🇧 English: `README.en.md` · 🇪🇺 Basque: `README.eu.md` · 🇦🇸 Bable/Asturian: `README.ast.md`
 - 📖 Didactic guide in all four languages: `docs/GUIA_DIDACTICA_ES.md`, `docs/GUIA_DIDACTICA_EN.md`, `docs/GUIA_DIDACTICA_EU.md`, `docs/GUIA_DIDACTICA_AST.md`

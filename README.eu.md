@@ -1,6 +1,6 @@
 # Capgemini enpresaren Orri Horikoak
 
-**Capgemini Espainiako** **kontaktu-datuen eta erreferentzia-pertsonen** bilatzaile lokala: egoitza nagusia, webgune ofizialean argitaratutako **19 bulego** (Sogeti barne), 6 zerbitzu zentral —kontaktua, prentsa, enplegua, inbertitzaileak, etika eta markak—, Espainiako zuzendaritza eta **24 profil profesional publiko** (18 50. urteurrenaren orrian, 4 zuzendaritzakoak eta 2 komunikaziokoak) = **51 kontaktu**.
+**Capgemini Espainiako** **kontaktu-datuen eta erreferentzia-pertsonen** bilatzaile lokala: **2 egoitza nagusi** (Madril eta Paris), webgune ofizialean argitaratutako **19 bulego** (Sogeti barne), 6 zerbitzu zentral —kontaktua, enplegua, inbertitzaileak, etika eta Capgemini Engineering eta Invent markak—, Espainiako zuzendaritza eta **24 profil profesional publiko** (18 50. urteurrenaren orrian, 4 zuzendaritzakoak eta 2 komunikaziokoak) = **51 kontaktu**.
 
 - 🇪🇸 Gaztelania: `README.md` · 🇬🇧 Ingelesa: `README.en.md` · 🇪🇺 Euskara: `README.eu.md` · 🇦🇸 Bable/Asturiera: `README.ast.md`
 - 📖 Gida didaktikoa lau hizkuntzetan: `docs/GUIA_DIDACTICA_ES.md`, `docs/GUIA_DIDACTICA_EN.md`, `docs/GUIA_DIDACTICA_EU.md`, `docs/GUIA_DIDACTICA_AST.md`

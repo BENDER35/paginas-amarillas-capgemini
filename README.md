@@ -1,6 +1,6 @@
 # Páginas Amarillas de la empresa Capgemini
 
-Buscador local de **datos de contacto y personas de referencia** de **Capgemini en España**: sede central, **19 oficinas** publicadas en la web oficial (incluida Sogeti), 6 servicios centrales —contacto, prensa, empleo, inversores, ética y marcas—, la dirección en España y **24 perfiles profesionales públicos** (18 de la página del 50 aniversario, 4 de dirección y 2 de comunicación) = **51 contactos**.
+Buscador local de **datos de contacto y personas de referencia** de **Capgemini en España**: **2 sedes centrales** (Madrid y París), **19 oficinas** publicadas en la web oficial (incluida Sogeti), 6 servicios centrales —contacto, empleo, inversores, ética y las marcas Capgemini Engineering e Invent—, la dirección en España y **24 perfiles profesionales públicos** (18 de la página del 50 aniversario, 4 de dirección y 2 de comunicación) = **51 contactos**.
 
 - 🇪🇸 Español: `README.md` · 🇬🇧 English: `README.en.md` · 🇪🇺 Euskara: `README.eu.md` · 🇦🇸 Bable/Asturianu: `README.ast.md`
 - 📖 Guía didáctica en los 4 idiomas: `docs/GUIA_DIDACTICA_ES.md`, `docs/GUIA_DIDACTICA_EN.md`, `docs/GUIA_DIDACTICA_EU.md`, `docs/GUIA_DIDACTICA_AST.md`

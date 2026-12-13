@@ -1,6 +1,6 @@
 # Páxines Amarilles de la empresa Capgemini
 
-Buscador llocal de **datos de contautu y persones de referencia** de **Capgemini n'España**: sede central, **19 oficines** publicaes na web oficial (Sogeti incluyida), 6 servicios centrales —contautu, prensa, emplegu, inversores, ética y marques—, la direición n'España y **24 perfiles profesionales públicos** (18 de la páxina del 50 aniversariu, 4 de direición y 2 de comunicación) = **51 contautos**.
+Buscador llocal de **datos de contautu y persones de referencia** de **Capgemini n'España**: **2 sedes centrales** (Madrid y París), **19 oficines** publicaes na web oficial (Sogeti incluyida), 6 servicios centrales —contautu, emplegu, inversores, ética y les marques Capgemini Engineering ya Invent—, la direición n'España y **24 perfiles profesionales públicos** (18 de la páxina del 50 aniversariu, 4 de direición y 2 de comunicación) = **51 contautos**.
 
 - 🇪🇸 Castellanu: `README.md` · 🇬🇧 Inglés: `README.en.md` · 🇪🇺 Vascu: `README.eu.md` · 🇦🇸 Bable/Asturianu: `README.ast.md`
 - 📖 Guía didáctica nos cuatro idiomes: `docs/GUIA_DIDACTICA_ES.md`, `docs/GUIA_DIDACTICA_EN.md`, `docs/GUIA_DIDACTICA_EU.md`, `docs/GUIA_DIDACTICA_AST.md`
