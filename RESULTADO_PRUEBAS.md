@@ -27,6 +27,16 @@ Autoprueba (`--probar`, idéntica en Java y en .NET): encuentra la sede y la ofi
 5. **Copia incrustada:** se generó con `tools/generar_datos_emergencia.py`; el JSON se parte en bloques <30 KB en Java (límite de 64 KB por constante String) y se incrusta como `raw string` en C#. Se probó el fallback forzando `PAGINAS_CAPGEMINI_JSON` a una ruta inexistente.
 6. **Runtime .NET:** el proyecto apunta a `net8.0` con `<RollForward>LatestMajor</RollForward>` para funcionar también con runtimes superiores (probado con SDK 10.0.116).
 
+## Prueba del ZIP de release
+
+Se descomprimió `dist/paginas-amarillas-capgemini-v1.0.0.zip` en una carpeta temporal y se ejecutó:
+
+- `./java/paginas-amarillas-capgemini --probar` → ✅ 16/16 (51 contactos).
+- `dotnet dotnet/publish/PaginasAmarillasCapgemini.dll --probar` → ✅ 16/16 (51 contactos).
+- `./java/paginas-amarillas-capgemini --buscar "laurent perea"` → ✅ 4 resultados (incluye la ficha del CEO).
+
+El ZIP incluye el `.jar` de Java, el lanzador `java/paginas-amarillas-capgemini`, el `.exe` framework-dependent de Windows y el `.pdb`, el `.dll` y los `.json` de publicación de .NET.
+
 ## Datos verificados en la fuente
 
 - Página oficial de ubicaciones: <https://www.capgemini.com/es-es/locations/>
