@@ -1,0 +1,11 @@
+# Artefactos de compilación (no se versionan)
+java/build/
+java/paginas-amarillas-capgemini
+java/paginas-amarillas-capgemini.jar
+dotnet/**/bin/
+dotnet/**/obj/
+dotnet/publish/
+*.class
+*.zip
+*.sha256
+dist/
