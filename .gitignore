@@ -9,3 +9,7 @@ dotnet/publish/
 *.zip
 *.sha256
 dist/
+
+sos_out/
+__pycache__/
+*.class

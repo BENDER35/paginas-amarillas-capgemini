@@ -18,7 +18,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Datos societarios publicados en el aviso de privacidad oficial de Capgemini España: Capgemini España, S.L., Calle Puerto de Somport 9, Edificio Oxxeo, 28050 Madrid, CIF B08377715. Teléfono central de la página de ubicaciones. No hay teléfono directo de la dirección publicado; no se inventa.",
-      "palabrasClave": "sede central madrid hq corporativo capgemini espana oxxeo somport direccion telefono cif b08377715 laurent perea ceo consejero delegado"
+      "palabrasClave": "sede central madrid hq corporativo capgemini espana oxxeo somport direccion telefono cif b08377715 laurent perea ceo consejero delegado",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "oficina-asturias",
@@ -34,7 +36,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Asturias Asturias capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Asturias Asturias capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-barcelona",
@@ -50,7 +54,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Barcelona Barcelona capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Barcelona Barcelona capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-cadiz",
@@ -66,7 +72,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Cádiz Cádiz capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Cádiz Cádiz capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-getafe",
@@ -82,7 +90,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Getafe Madrid capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Getafe Madrid capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-jaen",
@@ -98,7 +108,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Jaén (Mengíbar) Jaén capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Jaén (Mengíbar) Jaén capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-leon",
@@ -114,7 +126,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina León León capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina León León capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-madrid",
@@ -130,7 +144,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Madrid Madrid capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Madrid Madrid capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-murcia",
@@ -146,7 +162,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Murcia Murcia capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Murcia Murcia capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-malaga",
@@ -162,7 +180,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Málaga Málaga capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Málaga Málaga capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-oviedo",
@@ -178,7 +198,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Oviedo Asturias capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Oviedo Asturias capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-san-sebastian",
@@ -194,7 +216,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina San Sebastián Guipúzcoa capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina San Sebastián Guipúzcoa capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-sant-esteve-sesrovires",
@@ -210,7 +234,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Sant Esteve Sesrovires Barcelona capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Sant Esteve Sesrovires Barcelona capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-sevilla",
@@ -226,7 +252,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Sevilla Sevilla capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Sevilla Sevilla capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-valencia",
@@ -242,7 +270,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Valencia Valencia capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Valencia Valencia capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-valladolid",
@@ -258,7 +288,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Valladolid Valladolid capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Valladolid Valladolid capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-vigo",
@@ -274,7 +306,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Vigo Pontevedra capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Vigo Pontevedra capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-vitoria",
@@ -290,7 +324,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Vitoria-Gasteiz Álava capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Vitoria-Gasteiz Álava capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-zaragoza",
@@ -306,7 +342,9 @@
       "web": "https://www.capgemini.com/es-es/locations/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "oficina Zaragoza Zaragoza capgemini contacto direccion telefono centralita local"
+      "palabrasClave": "oficina Zaragoza Zaragoza capgemini contacto direccion telefono centralita local",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "oficina-sogeti-espana-barcelona",
@@ -322,7 +360,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/nuestras-marcas/sogeti/",
       "horario": "Lunes a viernes, horario de oficina (confirmar por teléfono)",
       "notas": "Dirección y teléfono publicados en la página oficial de ubicaciones de Capgemini (https://www.capgemini.com/es-es/locations/, consultada el 2026-12-13). La compañía no publica un teléfono directo distinto del central ni datos personales de la plantilla de cada oficina: no se inventan. Para una persona concreta, usa la centralita o el formulario oficial.",
-      "palabrasClave": "sogeti espana barcelona oficina capgemini diagonal 199 marca servicios tecnologia"
+      "palabrasClave": "sogeti espana barcelona oficina capgemini diagonal 199 marca servicios tecnologia",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "contacto-general-capgemini-espana",
@@ -338,7 +378,9 @@
       "web": "https://www.capgemini.com/es-es/contactenos/",
       "horario": "Formulario disponible 24/7; respuesta en horario laboral",
       "notas": "La web oficial no publica un correo electrónico de contacto general: ofrece un formulario. El teléfono indicado es la centralita de la sede de Madrid. No se inventan correos.",
-      "palabrasClave": "contacto general atencion cliente consultas formulario telefono central capgemini espana"
+      "palabrasClave": "contacto general atencion cliente consultas formulario telefono central capgemini espana",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "prensa-angeles-garcia-molero",
@@ -354,7 +396,9 @@
       "web": "https://www.capgemini.com/es-es/noticias/notas-de-prensa/",
       "horario": "Horario laboral (contacto previo por centralita o formulario de prensa)",
       "notas": "Nombre y cargo publicados en la sección «Contacto» de la página oficial de notas de prensa (https://www.capgemini.com/es-es/noticias/notas-de-prensa/, consultada el 2026-12-13). No se publica teléfono ni correo directo; no se inventan. Para medios, usa el formulario oficial indicando «Relaciones con medios».",
-      "palabrasClave": "prensa comunicacion marketing medios angeles garcia molero portavoz contacto capgemini"
+      "palabrasClave": "prensa comunicacion marketing medios angeles garcia molero portavoz contacto capgemini",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "prensa-luis-anton-tobalina",
@@ -370,7 +414,9 @@
       "web": "https://www.capgemini.com/es-es/noticias/notas-de-prensa/",
       "horario": "Horario laboral (contacto previo por centralita o formulario de prensa)",
       "notas": "Nombre y cargo publicados en la sección «Contacto» de la página oficial de notas de prensa (https://www.capgemini.com/es-es/noticias/notas-de-prensa/, consultada el 2026-12-13). No se publica teléfono ni correo directo; no se inventan.",
-      "palabrasClave": "prensa comunicacion marketing luis anton tobalina director contacto capgemini medios"
+      "palabrasClave": "prensa comunicacion marketing luis anton tobalina director contacto capgemini medios",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "empleo-talento-capgemini-espana",
@@ -386,7 +432,9 @@
       "web": "https://www.capgemini.com/es-es/talento/trabaja-en-capgemini/",
       "horario": "Portal disponible 24/7",
       "notas": "Las candidaturas se envían por el portal oficial; no se publica un correo de empleo. También existe el buscador global https://jobs.capgemini.com/.",
-      "palabrasClave": "empleo talento trabajo carreras seleccion cv candidatura jobs capgemini espana"
+      "palabrasClave": "empleo talento trabajo carreras seleccion cv candidatura jobs capgemini espana",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "inversores-capgemini",
@@ -402,7 +450,9 @@
       "web": "https://investors.capgemini.com/",
       "horario": "Horario laboral (Francia)",
       "notas": "El sitio de inversores es global y no publica un correo directo en la página de contacto general. El teléfono indicado es la centralita de la sede global de París.",
-      "palabrasClave": "inversores accionistas investor relations bolsa capgemini global paris"
+      "palabrasClave": "inversores accionistas investor relations bolsa capgemini global paris",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "etica-speakup-capgemini",
@@ -418,7 +468,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/valores-y-etica/speak-up/",
       "horario": "Canal disponible 24/7",
       "notas": "Canal oficial y confidencial. No se publica teléfono ni correo directo: se accede por la web. No usar este canal para consultas comerciales.",
-      "palabrasClave": "etica cumplimiento speakup denuncia canal confidencial valores capgemini"
+      "palabrasClave": "etica cumplimiento speakup denuncia canal confidencial valores capgemini",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "capgemini-engineering-espana",
@@ -434,7 +486,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/nuestras-marcas/capgemini-engineering/",
       "horario": "Lunes a viernes, horario de oficina",
       "notas": "Eva Cesteros fue nombrada para liderar Capgemini Engineering en España en el comunicado oficial del 13-01-2026 sobre el nombramiento de Laurent Perea. No se publica teléfono directo.",
-      "palabrasClave": "capgemini engineering ingenieria i+d altran eva cesteros espana marca"
+      "palabrasClave": "capgemini engineering ingenieria i+d altran eva cesteros espana marca",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "capgemini-invent-espana",
@@ -450,7 +504,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/nuestras-marcas/capgemini-invent/",
       "horario": "Lunes a viernes, horario de oficina",
       "notas": "Carmen Castellví fue nombrada Directora General de Capgemini Invent en España en el comunicado oficial del 03-04-2023. Verifica el cargo antes de contactar. No se publica teléfono directo.",
-      "palabrasClave": "capgemini invent estrategia innovacion diseno transformacion digital carmen castellvi espana marca"
+      "palabrasClave": "capgemini invent estrategia innovacion diseno transformacion digital carmen castellvi espana marca",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "sede-global-capgemini-paris",
@@ -466,7 +522,9 @@
       "web": "https://www.capgemini.com/contact-us/",
       "horario": "Lunes a viernes, horario de oficina (Francia)",
       "notas": "Datos de la página oficial de contacto global (consultada el 13-12-2026): T. +33 1 47 54 50 00, F. +33 1 47 54 50 25. Nombres del Consejo de Administración verificados en https://www.capgemini.com/about-us/management-and-governance/board-of-directors/.",
-      "palabrasClave": "sede global head office paris francia capgemini services sas aiman ezzat paul hermelin consejo administracion"
+      "palabrasClave": "sede global head office paris francia capgemini services sas aiman ezzat paul hermelin consejo administracion",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "direccion-laurent-perea",
@@ -482,7 +540,9 @@
       "web": "https://www.capgemini.com/es-es/noticias/notas-de-prensa/capgemini-nombra-a-laurent-perea-nuevo-consejero-delegado-de-capgemini-en-espana/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Nombramiento publicado por Capgemini el 13-01-2026, con efecto desde el 01-02-2026. No se publica teléfono ni correo directo; no se inventan. Contacto a través de la centralita o del formulario oficial.",
-      "palabrasClave": "laurent perea ceo consejero delegado direccion capgemini espana 2026"
+      "palabrasClave": "laurent perea ceo consejero delegado direccion capgemini espana 2026",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "direccion-eva-cesteros",
@@ -498,7 +558,9 @@
       "web": "https://www.capgemini.com/es-es/noticias/notas-de-prensa/capgemini-nombra-a-laurent-perea-nuevo-consejero-delegado-de-capgemini-en-espana/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Su nombramiento al frente de Capgemini Engineering en España se anunció en el comunicado oficial del 13-01-2026. No se publica teléfono ni correo directo; no se inventan.",
-      "palabrasClave": "eva cesteros directora general capgemini engineering espana direccion 2026"
+      "palabrasClave": "eva cesteros directora general capgemini engineering espana direccion 2026",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "direccion-carmen-castellvi",
@@ -514,7 +576,9 @@
       "web": "https://www.capgemini.com/es-es/noticias/notas-de-prensa/carmen-castellvi-nombrada-directora-de-capgemini-invent-espana/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Nombramiento publicado por Capgemini el 03-04-2023, efectivo desde el 01-04-2023. Verifica el cargo antes de contactar. No se publica teléfono ni correo directo.",
-      "palabrasClave": "carmen castellvi directora general capgemini invent espana direccion estrategia"
+      "palabrasClave": "carmen castellvi directora general capgemini invent espana direccion estrategia",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": "https://www.linkedin.com/company/capgemini"
     },
     {
       "id": "direccion-arancha-torres",
@@ -530,7 +594,9 @@
       "web": "https://news.google.com/search?q=Arancha%20Torres%20Capgemini%20Espa%C3%B1a",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Aviso de transparencia: este nombramiento apareció en prensa especializada el 09-09-2026 (Economía Digital), pero no se localizó confirmación en la web oficial de Capgemini en la fecha de consulta (2026-12-13). Verifícalo antes de usarlo. No se publica teléfono ni correo directo.",
-      "palabrasClave": "arancha torres presidenta capgemini espana rrhh direccion prensa 2026"
+      "palabrasClave": "arancha torres presidenta capgemini espana rrhh direccion prensa 2026",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-david-luengo",
@@ -546,7 +612,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia David Luengo Chief Sales & Portfolio Officer capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia David Luengo Chief Sales & Portfolio Officer capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-francisco-bermudez",
@@ -562,7 +630,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Francisco Bermúdez Executive VP Global Delivery Centers capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Francisco Bermúdez Executive VP Global Delivery Centers capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-sonia-sancho",
@@ -578,7 +648,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Sonia Sancho Client Partner capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Sonia Sancho Client Partner capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-pablo-quiroga",
@@ -594,7 +666,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Pablo Quiroga VP Corporate Real Estate Services capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Pablo Quiroga VP Corporate Real Estate Services capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-francisca-lopez",
@@ -610,7 +684,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Francisca López Internal Communication Manager capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Francisca López Internal Communication Manager capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-gabriel-enriquez",
@@ -626,7 +702,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Gabriel Enríquez Head of Cloud & Software Engineering capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Gabriel Enríquez Head of Cloud & Software Engineering capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-juan-manuel-sanchez",
@@ -642,7 +720,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Juan Manuel Sánchez Responsable sector Gran Consumo, Retail y Distribución capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Juan Manuel Sánchez Responsable sector Gran Consumo, Retail y Distribución capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-jose-carlos-iglesias",
@@ -658,7 +738,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia José Carlos Iglesias CTO Insights & Data Spain capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia José Carlos Iglesias CTO Insights & Data Spain capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-elisa-torio",
@@ -674,7 +756,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Elisa Torio Client Director Sogeti capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Elisa Torio Client Director Sogeti capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-german-navarro",
@@ -690,7 +774,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Germán Navarro People Manager Connectivity & Network Area Capgemini Engineering capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Germán Navarro People Manager Connectivity & Network Area Capgemini Engineering capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-araceli-rojas",
@@ -706,7 +792,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Araceli Rojas Manager Capgemini Engineering capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Araceli Rojas Manager Capgemini Engineering capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-minerva-pastor",
@@ -722,7 +810,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Minerva Pastor Senior Software Engineer capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Minerva Pastor Senior Software Engineer capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-carina-vernis",
@@ -738,7 +828,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Carina Vernis Responsable Formación y Desarrollo capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Carina Vernis Responsable Formación y Desarrollo capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-sergio-merino",
@@ -754,7 +846,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Sergio Merino Head of Digital Acceleration Capgemini Invent capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Sergio Merino Head of Digital Acceleration Capgemini Invent capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-carla-molinos",
@@ -770,7 +864,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Carla Molinos Head of Program Excellence Capgemini Invent capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Carla Molinos Head of Program Excellence Capgemini Invent capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-luis-javier-ortiz",
@@ -786,7 +882,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Luis Javier Ortiz Head of Delivery Cloud Infra Services capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Luis Javier Ortiz Head of Delivery Cloud Infra Services capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-juan-luis-lara",
@@ -802,7 +900,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Juan Luis Lara Director Centro de Asturias capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Juan Luis Lara Director Centro de Asturias capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     },
     {
       "id": "persona-nieves-pacheco",
@@ -818,7 +918,9 @@
       "web": "https://www.capgemini.com/es-es/sobre-nosotros/quienes-somos/capgemini-espana-cumple-50-anos/",
       "horario": "Horario laboral (contacto previo por centralita o formulario)",
       "notas": "Perfil profesional público en la web oficial de Capgemini España (página del 50 aniversario, consultada el 2026-12-13). No se publica teléfono ni correo directo: contacta a través de la centralita o del formulario oficial. Verifica el cargo antes de contactar; puede haber cambiado.",
-      "palabrasClave": "persona referencia Nieves Pacheco Líder RSC capgemini espana equipo 50 aniversario"
+      "palabrasClave": "persona referencia Nieves Pacheco Líder RSC capgemini espana equipo 50 aniversario",
+      "email_verificacion": "sin_correo_publicado",
+      "linkedin": ""
     }
   ]
 }
