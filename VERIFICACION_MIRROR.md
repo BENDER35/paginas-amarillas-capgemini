@@ -20,3 +20,5 @@ _(Pendiente de completar tras crear los repositorios y configurar los tokens.)_
 ## Resultado de la verificación
 
 _(Pendiente.)_
+
+<!-- Prueba GitLab->GitHub: este comentario se añadió con un commit directo en GitLab (13-12-2026). Si aparece en GitHub, el espejo GL->GH funciona. -->
